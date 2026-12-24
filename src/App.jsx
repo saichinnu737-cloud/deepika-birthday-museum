@@ -543,7 +543,7 @@ function BirthdayRoom() {
         outlineWidth={0.018}
         outlineColor="#71334B"
       >
-        HAPPY BIRTHDAY DEEPIKA!
+        HAPPY BIRTHDAY BANGARAM
       </Text>
 
       {/* Simple #27 text below the birthday heading - no background or frame */}
@@ -882,11 +882,9 @@ function App() {
           <div className="cake">🎂</div>
 
           <p className="birthday-message">
-            Today, the whole museum celebrates YOU!
           </p>
 
           <p className="birthday-subtitle">
-            A little world filled with memories, smiles and surprises.
           </p>
 
           <button
