@@ -586,7 +586,8 @@ image={`${import.meta.env.BASE_URL}images/deepika-left-2.jpg`}
       />
 
       {/* Second photo on the right wall */}
-      <WallPhoto
+      <WallPhotogit 
+
 image={`${import.meta.env.BASE_URL}images/deepika-right-2.jpg`}      
         position={[5.78, 1.4, 2.4]}
         rotation={[0, -Math.PI / 2, 0]}
