@@ -543,7 +543,7 @@ function BirthdayRoom() {
         outlineWidth={0.018}
         outlineColor="#71334B"
       >
-        HAPPY BIRTHDAY BANGARAM
+        HAPPY BIRTHDAY DPU
       </Text>
 
       {/* Simple #27 text below the birthday heading - no background or frame */}
