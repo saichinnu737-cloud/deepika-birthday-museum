@@ -570,8 +570,8 @@ function BirthdayRoom() {
 
       {/* Right wall - Deepika close-up portrait */}
       <WallPhoto
-image={`${import.meta.env.BASE_URL}images/deepika-right.jpg`}      
-  position={[5.78, 1.4, -0.5]}
+        image={`${import.meta.env.BASE_URL}images/deepika-right.jpg`}
+        position={[5.78, 1.4, -0.5]}
         rotation={[0, -Math.PI / 2, 0]}
       />
 
@@ -580,13 +580,13 @@ image={`${import.meta.env.BASE_URL}images/deepika-right.jpg`}
 
       {/* Second photo on the left wall */}
       <WallPhoto
-image={`${import.meta.env.BASE_URL}images/deepika-left-2.jpg`}      
+        image={`${import.meta.env.BASE_URL}images/deepika-left-2.jpg`}
         position={[-5.78, 1.4, 2.4]}
         rotation={[0, Math.PI / 2, 0]}
       />
 
       {/* Second photo on the right wall */}
-      <WallPhotogit 
+      <WallPhoto 
 
 image={`${import.meta.env.BASE_URL}images/deepika-right-2.jpg`}      
         position={[5.78, 1.4, 2.4]}
@@ -864,7 +864,7 @@ function App() {
       {/* Add your chosen track later as public/audio/happy-birthday.mp3 */}
       <audio
         ref={audioRef}
-        src="/audio/happy-birthday.mp3"
+        src={`${import.meta.env.BASE_URL}audio/happy-birthday.mp3`}
         loop
         preload="none"
       />
@@ -876,15 +876,17 @@ function App() {
           <h1>
             HAPPY
             <span>BIRTHDAY</span>
-            DPU
+            DEEPIKA!
           </h1>
 
           <div className="cake">🎂</div>
 
           <p className="birthday-message">
+            Today, the whole museum celebrates YOU!
           </p>
 
           <p className="birthday-subtitle">
+            A little world filled with memories, smiles and surprises.
           </p>
 
           <button
