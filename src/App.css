@@ -1,0 +1,218 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.birthday-page {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+  background:
+    radial-gradient(circle at top left, #ffe5a3, transparent 35%),
+    radial-gradient(circle at bottom right, #ffb1a8, transparent 35%),
+    linear-gradient(135deg, #ff7b32, #ed493b);
+}
+
+.birthday-card {
+  position: relative;
+  z-index: 2;
+  width: min(700px, 100%);
+  padding: 55px 25px;
+  text-align: center;
+  background: #fff8e9;
+  border: 5px solid #ffd166;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px rgba(90, 25, 10, 0.25);
+}
+
+.museum-label {
+  color: #c64b25;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  color: #e94e35;
+  font-size: clamp(38px, 8vw, 75px);
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+h1 span {
+  display: block;
+  color: #f39b20;
+}
+
+.cake {
+  font-size: 90px;
+  margin: 25px 0;
+  animation: bounce 2s infinite;
+}
+
+.birthday-message {
+  color: #7b3025;
+  font-size: 21px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.birthday-subtitle {
+  color: #805e52;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.enter-button {
+  border: none;
+  border-radius: 50px;
+  padding: 16px 32px;
+  background: #e94e35;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 7px 0 #a93225;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.enter-button:hover {
+  background: #c93629;
+  transform: translateY(-3px);
+}
+
+.enter-button span {
+  margin-left: 10px;
+}
+
+.bottom-message {
+  margin-top: 35px;
+  color: #a56b4f;
+  font-size: 14px;
+}
+
+.balloon,
+.sparkle {
+  position: absolute;
+  z-index: 1;
+  user-select: none;
+}
+
+.balloon {
+  font-size: 65px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.balloon-one {
+  top: 10%;
+  left: 8%;
+}
+
+.balloon-two {
+  top: 15%;
+  right: 8%;
+  animation-delay: 1s;
+}
+
+.balloon-three {
+  bottom: 8%;
+  left: 12%;
+  animation-delay: 2s;
+}
+
+.sparkle {
+  font-size: 35px;
+}
+
+.sparkle-one {
+  top: 25%;
+  left: 25%;
+}
+
+.sparkle-two {
+  bottom: 20%;
+  right: 18%;
+}
+
+.sparkle-three {
+  top: 12%;
+  right: 35%;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 600px) {
+  .birthday-card {
+    padding: 45px 18px;
+  }
+
+  .balloon {
+    font-size: 42px;
+  }
+
+  .cake {
+    font-size: 70px;
+  }
+
+  .birthday-message {
+    font-size: 18px;
+  }
+}
+
+.museum-scene {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  background: #ffd6a5;
+}
+
+.museum-scene canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 5;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #e94e35;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
